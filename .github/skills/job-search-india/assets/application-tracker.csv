@@ -1,0 +1,3 @@
+application_id,company,role,location,work_mode,source_board,job_url,fit_tier,date_applied,status,referral_contact,comp_range_lpa,resume_version,last_updated,next_action,notes
+APP-001,Example Corp,Senior QA Automation Engineer,Hyderabad,Hybrid,Naukri,https://example.com/jobs/123,Strong Match,2026-12-20,Applied,,18-24,resume-qa-v1,2026-12-20,Follow up on LinkedIn in 5 days,Matched Playwright and CI/CD requirements
+APP-002,Acme Labs,SDET,Remote - India,Remote,LinkedIn,https://example.com/jobs/456,Stretch,2026-12-20,Shortlisted,Optional,,,2026-12-20,Tailor API testing bullet points,Check notice period flexibility

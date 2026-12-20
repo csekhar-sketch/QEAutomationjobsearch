@@ -1,0 +1,25 @@
+name: Validate skills
+
+on:
+  push:
+    paths:
+      - ".github/skills/**"
+      - ".github/workflows/validate-skills.yml"
+  pull_request:
+    paths:
+      - ".github/skills/**"
+      - ".github/workflows/validate-skills.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check job-search-india skill files
+        run: |
+          test -f .github/skills/README.md
+          test -f .github/skills/job-search-india/SKILL.md
+          test -f .github/skills/job-search-india/references/how-to-use.md
+          test -f .github/skills/job-search-india/references/search-config.example.json
+          test -f .github/skills/job-search-india/assets/application-tracker.csv
+          grep -q '^name: job-search-india$' .github/skills/job-search-india/SKILL.md

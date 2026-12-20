@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "name": "Candidate",
+    "skills": ["Playwright", "TypeScript","TOSCA", "API Testing", "CI/CD"],
+    "resume_source": "local-or-uploaded-only"
+  },
+  "search": {
+    "recency_window": "48h",
+    "allowed_windows": ["24h", "48h", "7d", "30d"],
+    "max_roles_per_run": 15,
+    "boards": ["LinkedIn", "Naukri", "Instahyre", "Cutshort", "Hirist", "Foundit"],
+    "work_modes": ["Remote", "Hybrid"],
+    "locations": ["Bengaluru", "Hyderabad", "Pune", "Chennai"],
+    "exclude_keywords": ["intern", "walk-in", "staffing-only"]
+  },
+  "compensation": {
+    "currency": "INR",
+    "unit": "LPA",
+    "min": null,
+    "max": null
+  },
+  "privacy": {
+    "redact_pii_in_exports": true,
+    "store_tracker_outside_repo": true
+  }
+}
